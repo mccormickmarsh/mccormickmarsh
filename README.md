@@ -37,7 +37,9 @@
 <br>
 
 <a href="https://prns.cc/qhjki">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=100000&duration=1&color=6E8FA0&center=true&vCenter=true&width=300&lines=STENNY+-+12K" alt="STENNY - 12K">
+  <a href="https://prns.cc/qhjki">
+  <img src="https://img.shields.io/badge/STENNY-12K-6E8FA0?style=for-the-badge&labelColor=EAB4A2&color=6E8FA0" alt="STENNY - 12K">
+  </a>
 </a>
 
 <br>
