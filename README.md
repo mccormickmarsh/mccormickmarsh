@@ -7,4 +7,27 @@
 <br>
 
 <a href="https://prns.cc/qhjki">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=100000&duration=1&color=EAB4A2&center=true&v
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=100000&duration=1&color=EAB4A2&center=true&vCenter=true&width=300&lines=kill+your+dad,+Stan." alt="kill your dad, Stan.">
+</a>
+
+<br><br>
+
+<a href="https://surroundeddark.atabook.org">
+  <img src="https://user69062.na.imgto.link/public/20261207/8b8ec28a064ad41ab4e24b6b-58974.avif" width="320">
+</a>
+
+<br>
+
+<a href="https://prns.cc/qhjki">
+  <img src="https://user69062.na.imgto.link/public/20261207/f4463123648ec0b9d62253c3-58975.avif" width="320">
+</a>
+
+<br>
+
+### ♫ now playing ♫
+
+<a href="https://open.spotify.com/search/Missing%20Kitty%20Kreayshawn">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=100000&duration=1&color=EAB4A2&center=true&vCenter=true&width=500&lines=Cause+kitty,+you+better+not+be+dead" alt="Cause kitty, you better not be dead">
+</a>
+
+<a href="https://open
