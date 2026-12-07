@@ -21,3 +21,8 @@
 </td>
 <td align="center">
 <a href="https://prns.cc/qhjki">
+  <img src="https://user69062.na.imgto.link/public/20261207/f4463123648ec0b9d62253c3-58975.avif" width="160">
+</a>
+</td>
+</tr>
+</table>
